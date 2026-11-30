@@ -52,7 +52,7 @@ I also curated the frontend track of Meet Magento Poland 2018, so yes, I got the
 - 🐄 **[Paszomistrz](https://paszomistrz.pl)**: turns milk test reports into feeding plans for dairy herds. Yes, cows. Full-stack means *full* stack.
 - 😬 **[Cringe-o-meter](https://cringe-o-meter.com)**: rates the cringe on your LinkedIn feed. A public service.
 - 🧩 Small useful bits: [astro-electron](https://github.com/Igloczek/astro-electron), [astro-bun-adapter](https://github.com/Igloczek/astro-bun-adapter)
-- 🏠 **Home Assistant**: maintained forks of the Xiaomi vacuum integrations, picking up the fixes and features upstream left open.
+- 🏠 **Home Assistant add-ons**: integrations and cards for my smart home, shared for yours.
   - [better-xiaomi-cloud-map-extractor](https://github.com/Igloczek/better-xiaomi-cloud-map-extractor) - live vacuum maps from the Xiaomi cloud
   - [lovelace-better-xiaomi-vacuum-map-card](https://github.com/Igloczek/lovelace-better-xiaomi-vacuum-map-card) - map-based vacuum controls, built test-first
 
