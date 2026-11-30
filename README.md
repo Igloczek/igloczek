@@ -51,7 +51,9 @@ I also curated the frontend track of Meet Magento Poland 2018, so yes, I got the
 - 🏔️ **[Alpine.js Pro](https://alpinejs.pro)**: devtools for Alpine.js, Livewire & friends
 - 🐄 **[Paszomistrz](https://paszomistrz.pl)**: turns milk test reports into feeding plans for dairy herds. Yes, cows. Full-stack means *full* stack.
 - 😬 **[Cringe-o-meter](https://cringe-o-meter.com)**: rates the cringe on your LinkedIn feed. A public service.
-- 🧩 Small useful bits: [astro-electron](https://github.com/Igloczek/astro-electron), [astro-bun-adapter](https://github.com/Igloczek/astro-bun-adapter)
+- 🚀 **Astro integrations**: plugging Astro into runtimes it doesn't support out of the box.
+  - [astro-electron](https://github.com/Igloczek/astro-electron) - build cross-platform desktop apps with Astro and Electron
+  - [astro-bun-adapter](https://github.com/Igloczek/astro-bun-adapter) - run Astro SSR on Bun's native HTTP server
 - 🏠 **Home Assistant add-ons**: integrations and cards for my smart home, shared for yours.
   - [better-xiaomi-cloud-map-extractor](https://github.com/Igloczek/better-xiaomi-cloud-map-extractor) - live vacuum maps from the Xiaomi cloud
   - [lovelace-better-xiaomi-vacuum-map-card](https://github.com/Igloczek/lovelace-better-xiaomi-vacuum-map-card) - map-based vacuum controls, built test-first
