@@ -57,8 +57,11 @@ I also curated the frontend track of Meet Magento Poland 2018, so yes, I got the
 - 🏠 **Home Assistant add-ons**: integrations and cards for my smart home, shared for yours.
   - [better-xiaomi-cloud-map-extractor](https://github.com/Igloczek/better-xiaomi-cloud-map-extractor) - live vacuum maps from the Xiaomi cloud
   - [lovelace-better-xiaomi-vacuum-map-card](https://github.com/Igloczek/lovelace-better-xiaomi-vacuum-map-card) - map-based vacuum controls, built test-first
+- 🖨️ **3D printing**: tooling for my Klipper printer and the slicer that feeds it.
+  - [spoolman-for-orcaslicer](https://github.com/Igloczek/spoolman-for-orcaslicer) - your Spoolman spools in OrcaSlicer's filament list, with the grams left
+  - [klipper-bed-mesh-editor](https://github.com/Igloczek/klipper-bed-mesh-editor) - edit Klipper bed meshes [in the browser](https://klipper-bed-mesh-editor.vercel.app)
 
-🔧 Off the keyboard: 3D printing, smart home and reviving old hardware. Naturally, each hobby ends up with its own repo: [klipper-bed-mesh-editor](https://github.com/Igloczek/klipper-bed-mesh-editor), [ASUS Xonar U1](https://github.com/Igloczek/asus-xonar-u1-windows) sound card support on Windows 11.
+🔧 Off the keyboard: 3D printing, smart home and reviving old hardware. Naturally, each hobby ends up with its own repo, even the old hardware: [ASUS Xonar U1](https://github.com/Igloczek/asus-xonar-u1-windows) sound card support on Windows 11.
 
 ### 🤝 Work with me
 
